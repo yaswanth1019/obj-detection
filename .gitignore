@@ -1,0 +1,33 @@
+[Libraries and caches]
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+UserSettings/
+MemoryCaptures/
+*.pidb
+*.suo
+*.user
+*.userprefs
+*.unityproj
+*.tmproj
+*.csproj
+*.vcxproj
+*.pidb.meta
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+[Backup and debug]
+*_BackUpThisFolder_ButDontShipItWithYourGame/
+*_BurstDebugInformation_DoNotShip/
+*.apk
+*.aab
+
+[Other]
+.DS_Store
+Thumbs.db
